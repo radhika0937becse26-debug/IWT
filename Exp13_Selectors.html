@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial;
+            background-color: #eaf2f8;
+            color: #333;
+            margin: 0;
+            padding:0;
+            font-size: 10px;
+        }
+        h1 {
+            text-align: center;
+            color: white;
+        }
+
+        p {
+            font-size: 10px;
+            line-height: 1.2;
+        }
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            width: 50%;
+            margin: 10px auto;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        .highlight {
+            color: #1565c0;
+            font-weight: bold;
+        }
+        /* ID Selector */
+        #main-heading {
+            background-color: #163b65;
+            padding: 10px;
+        }
+        #student-name {
+            color: #163b65;
+            text-align: center;
+        }
+        /* Attribute Selector */
+        input[type="email"] {
+            border: 2px solid #1565c0;
+            padding: 10px;
+            width: 90%;
+        }
+        /* Combined Selector */
+        .profile h2 {
+            color: #245b8f;
+            border-bottom: 2px solid #245b8f;
+            padding-bottom: 8px;
+        }
+        .profile p {
+            color: #444;
+        }
+        /* Specificity */
+        p {
+            color: green;
+        }
+        .highlight {
+            color: blue;
+        }
+
+        #special {
+            color: red;
+        }
+
+        /* Inheritance */
+        .profile {
+            font-family: Georgia;
+            color: #333;
+        }
+
+        .profile p {
+            font-family: inherit;
+        }
+
+        button {
+            background-color: #163b65;
+            color: white;
+            padding: 12px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #245b8f;
+        }
+    </style>
+</head>
+<body>
+    <!-- ID Selector -->
+    <header id="main-heading">
+        <h1>Student Profile Webpage</h1>
+        <p style="color:white; text-align:center;">
+            Welcome to My Personal Profile
+        </p>
+    </header>
+    <main>
+        <!-- Class Selector -->
+        <div class="profile">
+            <h2 id="student-name">My Profile</h2>
+            <p><strong>Name:</strong> Radhika</p>
+            <p><strong>Course:</strong> B.Tech Computer Science</p>
+            <p><strong>College:</strong> ABC College</p>
+            <p><strong>Year:</strong> First Year</p>
+            <h2>About Me</h2>
+            <p>
+                Hello! I am a computer science student.
+                I am interested in learning web development
+                and improving my technical skills.
+            </p>
+            <h2>My Hobbies</h2>
+            <ul>
+                <li>Reading Books</li>
+                <li>Listening to Music</li>
+                <li>Learning New Technologies</li>
+                <li>Playing Sports</li>
+            </ul>
+            <h2>My Skills</h2>
+            <p class="highlight">
+                HTML, CSS and Basic Programming
+            </p>
+            <p id="special">
+                I always try to learn something new.
+            </p>
+            <h2>Contact Information</h2>
+            <form>
+                <label for="email">Email Address:</label>
+                <br><br>
+                <!-- Attribute Selector -->
+                <input type="email"
+                       id="email"
+                       placeholder="Enter your email">
+
+                <br><br>
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </main>
+    <footer style="text-align:center; padding:15px;">
+        <p>&copy; 2026 Student Profile. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
