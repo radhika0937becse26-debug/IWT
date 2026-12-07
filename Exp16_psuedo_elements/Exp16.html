@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pseudo Classes and Elements</title>
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: lightblue;
+}
+
+h1::before {
+    content: "★ ";
+    color: orange;
+}
+
+h1::after {
+    content: " ★";
+    color: orange;
+}
+
+p:hover {
+    color: red;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: green;
+}
+
+li:first-child {
+    color: red;
+}
+
+li:last-child {
+    color: blue;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>My College Webpage</h1>
+
+<p>Welcome to my college website.</p>
+
+<h3>Our Courses</h3>
+
+<ul>
+    <li>B.Tech</li>
+    <li>BCA</li>
+    <li>MCA</li>
+</ul>
+
+<button>Click Here</button>
+
+</body>
+</html>
