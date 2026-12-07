@@ -1,0 +1,401 @@
+!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Student Portal</title>
+
+    <meta name="description" content="College student portal for courses, student registration, announcements and feedback.">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f3f6fb;
+            color: #263238;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #173f70;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav {
+            background-color: #102d50;
+            padding: 14px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 9px 14px;
+            border-radius: 5px;
+        }
+
+        nav a:hover,
+        nav a:focus {
+            background-color: #3168a5;
+            outline: 2px solid white;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            margin-bottom: 22px;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 7px #d9e0ea;
+            scroll-margin-top: 15px;
+        }
+
+        h2 {
+            color: #173f70;
+            margin-top: 0;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+        }
+
+        .card {
+            border: 1px solid #d6e0ed;
+            border-radius: 8px;
+            padding: 16px;
+            background-color: #f8fbff;
+        }
+
+        button {
+            background-color: #1765ad;
+            color: white;
+            border: none;
+            padding: 11px 18px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        button:hover {
+            background-color: #104b83;
+        }
+
+        button:focus,
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: 2px solid #1765ad;
+            outline-offset: 2px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            max-width: 500px;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #aebdce;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        .message {
+            margin-top: 15px;
+            padding: 12px;
+            border-radius: 5px;
+            display: none;
+            background-color: #e3f5e9;
+            color: #155b32;
+        }
+
+        .announcement {
+            border-left: 4px solid #1765ad;
+            padding-left: 12px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #102d50;
+            color: white;
+            text-align: center;
+            padding: 18px;
+        }
+
+        @media (max-width: 600px) {
+            main {
+                padding: 12px;
+            }
+
+            section {
+                padding: 16px;
+            }
+
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>ABC College Student Portal</h1>
+    <p>Your education, your future, your success!</p>
+</header>
+
+<nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#courses">Courses</a>
+    <a href="#announcements">Announcements</a>
+    <a href="#registration">Registration</a>
+    <a href="#feedback">Feedback</a>
+</nav>
+
+<main>
+
+    <section id="home">
+        <h2>Welcome to the Student Portal</h2>
+        <p>
+            Welcome to ABC College Student Portal. This portal
+            helps students explore courses, read announcements,
+            register their details and share feedback.
+        </p>
+        <button type="button" onclick="showWelcome()">
+            Get Started
+        </button>
+        <div id="welcomeMessage" class="message" role="status">
+            Welcome! Choose a section from the navigation menu.
+        </div>
+    </section>
+
+    <section id="dashboard">
+        <h2>Student Dashboard</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>My Courses</h3>
+                <p>Explore your available subjects and learning areas.</p>
+                <a href="#courses">View Courses</a>
+            </div>
+
+            <div class="card">
+                <h3>Announcements</h3>
+                <p>Read the latest college updates and reminders.</p>
+                <a href="#announcements">Read Updates</a>
+            </div>
+
+            <div class="card">
+                <h3>Student Registration</h3>
+                <p>Enter your details in the student registration form.</p>
+                <a href="#registration">Register Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses">
+        <h2>Available Courses</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and JavaScript.</p>
+                <button type="button" onclick="selectCourse('Web Development')">
+                    Select Course
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>Computer Science</h3>
+                <p>Explore computing concepts and problem-solving.</p>
+                <button type="button" onclick="selectCourse('Computer Science')">
+                    Select Course
+                </button>
+            </div>
+
+            <div class="card">
+                <h3>C Programming</h3>
+                <p>Learn variables, loops, functions and arrays.</p>
+                <button type="button" onclick="selectCourse('C Programming')">
+                    Select Course
+                </button>
+            </div>
+        </div>
+
+        <p id="courseMessage" class="message" role="status"></p>
+    </section>
+
+    <section id="announcements">
+        <h2>College Announcements</h2>
+
+        <div class="announcement">
+            <h3>Admissions</h3>
+            <p>Students can use the registration section to enter their details.</p>
+        </div>
+
+        <div class="announcement">
+            <h3>Academic Updates</h3>
+            <p>Check this section regularly for important academic information.</p>
+        </div>
+
+        <div class="announcement">
+            <h3>Student Activities</h3>
+            <p>Take part in college activities and skill development programs.</p>
+        </div>
+    </section>
+
+    <section id="registration">
+        <h2>Student Registration Form</h2>
+
+        <p>Enter your information in the fields below.</p>
+
+        <form id="studentForm">
+            <label for="studentName">Full Name</label>
+            <input type="text" id="studentName" name="studentName"
+                   placeholder="Enter your full name"
+                   minlength="3" maxlength="60" required>
+
+            <label for="studentEmail">Email Address</label>
+            <input type="email" id="studentEmail" name="studentEmail"
+                   placeholder="Enter your email" required>
+
+            <label for="studentId">Student ID</label>
+            <input type="text" id="studentId" name="studentId"
+                   placeholder="Enter student ID"
+                   minlength="3" maxlength="20" required>
+
+            <label for="studentCourse">Choose Course</label>
+            <select id="studentCourse" name="studentCourse" required>
+                <option value="">Select a course</option>
+                <option>Web Development</option>
+                <option>Computer Science</option>
+                <option>C Programming</option>
+            </select>
+
+            <br><br>
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Clear Form</button>
+        </form>
+
+        <div id="registrationMessage" class="message"
+             role="status" aria-live="polite"></div>
+    </section>
+
+    <section id="feedback">
+        <h2>Student Feedback</h2>
+
+        <p>Share your suggestions to help improve the portal.</p>
+
+        <form id="feedbackForm">
+            <label for="feedbackName">Your Name</label>
+            <input type="text" id="feedbackName" name="feedbackName"
+                   minlength="2" maxlength="60" required>
+
+            <label for="rating">Rate the Portal</label>
+            <select id="rating" name="rating" required>
+                <option value="">Choose a rating</option>
+                <option value="5">Excellent</option>
+                <option value="4">Very Good</option>
+                <option value="3">Good</option>
+                <option value="2">Fair</option>
+                <option value="1">Needs Improvement</option>
+            </select>
+
+            <label for="comments">Your Feedback</label>
+            <textarea id="comments" name="comments"
+                      rows="4" minlength="5" maxlength="500"
+                      placeholder="Write your comments here"
+                      required></textarea>
+
+            <br><br>
+            <button type="submit">Send Feedback</button>
+        </form>
+
+        <div id="feedbackMessage" class="message"
+             role="status" aria-live="polite"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 ABC College Student Portal</p>
+    <p>Designed for simple and accessible student navigation.</p>
+    <a href="#home" style="color: white;">Back to Top</a>
+</footer>
+
+<script>
+    function showWelcome() {
+        document.getElementById("welcomeMessage").style.display = "block";
+    }
+
+    function selectCourse(courseName) {
+        document.getElementById("studentCourse").value = courseName;
+
+        document.getElementById("courseMessage").textContent =
+            courseName + " selected. You can complete the registration form below.";
+
+        document.getElementById("courseMessage").style.display = "block";
+    }
+
+    document.getElementById("studentForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        document.getElementById("registrationMessage").textContent =
+            "Registration form completed successfully! This is a demo; your information has not been saved to a server.";
+
+        document.getElementById("registrationMessage").style.display = "block";
+    });
+
+    document.getElementById("studentForm").addEventListener("reset", function() {
+        document.getElementById("registrationMessage").style.display = "none";
+    });
+
+    document.getElementById("feedbackForm").addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        document.getElementById("feedbackMessage").textContent =
+            "Thank you for your feedback! This demo does not send or store your response.";
+
+        document.getElementById("feedbackMessage").style.display = "block";
+    });
+
+    document.getElementById("feedbackForm").addEventListener("reset", function() {
+        document.getElementById("feedbackMessage").style.display = "none";
+    });
+</script>
+
+</body>
+</html>
+
+
+
