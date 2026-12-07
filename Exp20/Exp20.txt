@@ -1,0 +1,1 @@
+Identify and correct HTML and CSS errors in a college website using Browser Developer Tools and validate the corrected code.
