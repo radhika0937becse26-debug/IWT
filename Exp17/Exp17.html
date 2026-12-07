@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Animation</title>
+
+<style>
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: lightblue;
+}
+
+h1 {
+    color: darkblue;
+}
+
+.card {
+    background-color: white;
+    width: 200px;
+    padding: 20px;
+    margin: 30px auto;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+.card:hover {
+    transform: scale(1.1);
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: green;
+    transform: rotate(5deg);
+}
+
+img {
+    width: 100px;
+    animation: move 2s infinite alternate;
+}
+
+@keyframes move {
+    from {
+        transform: translateX(-20px);
+    }
+    to {
+        transform: translateX(20px);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>CSS Animation Demo</h1>
+
+<div class="card">
+    <h2>My College</h2>
+    <p>Welcome to my website.</p>
+    <img src="https://via.placeholder.com/100" alt="Sample image">
+    <br><br>
+    <button>Click Here</button>
+</div>
+
+</body>
+</html>
