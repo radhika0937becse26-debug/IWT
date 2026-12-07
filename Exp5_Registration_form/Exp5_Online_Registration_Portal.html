@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+<body>
+<h1 align="center">STUDENT REGISTRATION FORM</h1>
+<hr>
+<p align="center">
+Welcome to the Online Student Registration Portal.
+Fill in all the details carefully to complete your registration.
+</p>
+<hr>
+<form>
+<table width="100%" border="1" cellspacing="8" cellpadding="8">
+<tr>
+<td width="50%" valign="top">
+<h3>Personal Information</h3>
+Full Name:
+<input type="text" name="name" required>
+<br><br>
+Father's Name:
+<input type="text" name="father">
+<br><br>
+Mother's Name:
+<input type="text" name="mother">
+<br><br>
+Date of Birth:
+<input type="date" name="dob">
+<br><br>
+Gender:
+<input type="radio" name="gender" value="Male">Male
+<input type="radio" name="gender" value="Female">Female
+<input type="radio" name="gender" value="Other">Other
+<br><br>
+Email Address:
+<input type="email" name="email" required>
+<br><br>
+Mobile Number:
+<input type="tel" name="mobile">
+<br><br>
+Create Password:
+<input type="password" name="password" required>
+<br><br>
+Confirm Password:
+<input type="password" name="confirm">
+<br><br>
+Upload Photograph:
+<input type="file" name="photo" accept="image/*">
+<br><br>
+Address:
+<br>
+<textarea name="address" rows="3" cols="30"></textarea>
+<br><br>
+<h3>Educational Information</h3>
+Previous Qualification:
+<select name="qualification">
+<option>Select Qualification</option>
+<option>10th Pass</option>
+<option>12th Pass</option>
+<option>Diploma</option>
+</select>
+<br><br>
+School Name:
+<input type="text" name="school">
+<br><br>
+Board Name:
+<select name="board">
+<option>CBSE</option>
+<option>ICSE</option>
+<option>PSEB</option>
+<option>Other</option>
+</select>
+<br><br>
+Passing Year:
+<input type="number" name="year">
+<br><br>
+Percentage:
+<input type="number" name="percentage" min="0" max="100">
+<br><br>
+</td>
+<td width="50%" valign="top">
+<h3>Course Information</h3>
+Choose Department:
+<select name="department">
+<option>Select Department</option>
+<option>Computer Science</option>
+<option>Information Technology</option>
+<option>Mechanical Engineering</option>
+<option>Electrical Engineering</option>
+<option>Civil Engineering</option>
+</select>
+<br><br>
+Select Course:
+<select name="course">
+<option>Select Course</option>
+<option>B.Tech</option>
+<option>BCA</option>
+<option>BBA</option>
+<option>B.Sc</option>
+<option>B.Com</option>
+</select>
+<br><br>
+Study Mode:
+<input type="radio" name="mode" value="Regular">Regular
+<input type="radio" name="mode" value="Distance">Distance
+<br><br>
+Preferred Subjects:
+<br>
+<input type="checkbox" name="subject" value="Maths">Mathematics
+<br>
+<input type="checkbox" name="subject" value="Computer">Computer Science
+<br>
+<input type="checkbox" name="subject" value="Physics">Physics
+<br>
+<input type="checkbox" name="subject" value="English">English
+<br><br>
+Hostel Required:
+<input type="radio" name="hostel" value="Yes">Yes
+<input type="radio" name="hostel" value="No">No
+<br><br>
+<h3>Additional Information</h3>
+Hobbies:
+<br>
+<input type="checkbox" name="hobby" value="Reading">Reading
+<br>
+<input type="checkbox" name="hobby" value="Sports">Sports
+<br>
+<input type="checkbox" name="hobby" value="Music">Music
+<br>
+<input type="checkbox" name="hobby" value="Coding">Coding
+<br><br>
+Emergency Contact Name:
+<input type="text" name="emergency">
+<br><br>
+Emergency Contact Number:
+<input type="tel" name="emergency_mobile">
+<br><br>
+Why do you want to join this college?
+<br>
+<textarea name="reason" rows="4" cols="35"></textarea>
+<br><br>
+Additional Comments:
+<br>
+<textarea name="comments" rows="4" cols="35"></textare>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+<button type="submit">Register Now</button>
+<button type="reset">Clear Form</button>
+</td>
+</tr>
+</table>
+</form>
+<hr>
+<h3 align="center">College Admission Office</h3>
+<p align="center">
+Thank you for choosing our college. Please check all details
+before submitting your registration form.
+</p>
+</body>
+</html>
