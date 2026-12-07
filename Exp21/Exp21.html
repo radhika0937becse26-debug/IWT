@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightblue;
+            text-align: center;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            padding: 15px;
+        }
+
+        .container {
+            padding: 15px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .box {
+            background: white;
+            padding: 15px;
+            margin: 15px auto;
+            max-width: 500px;
+            border-radius: 10px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 22px;
+            }
+
+            .box {
+                margin: 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>College Annual Fest</h1>
+    <p>Welcome to Our College Event</p>
+</header>
+
+<div class="container">
+
+    <div class="box">
+        <h2>Event Details</h2>
+
+        <img src="event.jpg"
+             alt="College annual fest"
+             loading="lazy">
+
+        <p>Date: 20 December 2026</p>
+        <p>Venue: College Auditorium</p>
+
+        <button onclick="alert('Registration Successful!')">
+            Register Now
+        </button>
+    </div>
+
+</div>
+
+</body>
+</html>
